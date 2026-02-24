@@ -4,7 +4,7 @@
 ### Название веток
 Называем свои ветки по шаблону. Создаем свои ветки от ветки `develop`
 
-Пример: `chore/FRONTEND_setupProject_initProject`
+**Пример**: `chore/FRONTEND_setupProject_initProject`
 
 * chore - тип (см. возможные типы) 
 * FRONTEND - захардкожено, пишем именно так, капсом
@@ -13,7 +13,7 @@
 
 * initProject - ваше описание
 
-Возможные типы:
+**Возможные типы**:
 * 'build',
 * 'ci',
 * 'docs',
