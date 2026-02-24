@@ -6,10 +6,12 @@
 
 Пример: `chore/FRONTEND_setupProject_initProject`
 
-chore - тип (см. возможные типы) 
-FRONTEND - захардкожено, пишем именно так, капсом
-setupProject - название вашего ишью
-initProject - ваше описание
+* chore - тип (см. возможные типы) 
+* FRONTEND - захардкожено, пишем именно так, капсом
+
+* setupProject - название вашего ишью
+
+* initProject - ваше описание
 
 Возможные типы:
 * 'build',
