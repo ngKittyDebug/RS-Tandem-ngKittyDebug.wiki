@@ -12,16 +12,16 @@
 * initProject - ваше описание
 
 **Возможные типы**:
-* 'build',
-* 'ci',
-* 'docs',
-* 'feat',
-* 'fix',
-* 'perf',
-* 'refactor',
-* 'revert',
-* 'style',
-* 'test',
-* 'chore'
+* build
+* ci
+* docs
+* feat
+* fix
+* perf
+* refactor
+* revert
+* style
+* test
+* chore
 
 Если создадите ветку не по шаблону, она не пройдет валидацию
