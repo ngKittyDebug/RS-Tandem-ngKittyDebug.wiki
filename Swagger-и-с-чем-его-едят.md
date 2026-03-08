@@ -187,7 +187,7 @@
 1. Нажмите кнопку **Authorize** 🔑 (вверху справа)
 2. В поле введите токен в формате:
    ```
-   Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+   eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
    ```
 3. Нажмите **Authorize**
 4. Нажмите **Close**
