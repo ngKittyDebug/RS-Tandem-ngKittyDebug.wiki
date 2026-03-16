@@ -42,3 +42,5 @@ import { EyeCompassDirective } from '../путь/к/директиве';
 <path data-pupil ... />
 ```
 > Работает для `<ellipse>` и `<path>`.
+
+## Пожалуйста, не переворачивайте свои SVG!
