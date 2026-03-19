@@ -26,11 +26,11 @@ import { EyeCompassDirective } from '../путь/к/директиве';
 
 ###  Использование в HTML
 
-В SVG добавьте атрибут директивы:
+В компоненте добавьте атрибут директивы:
 ```html
-<svg appEyeCompass>
+<div appEyeCompass>
   ...
-</svg>
+</div>
 ```
 ---
 
