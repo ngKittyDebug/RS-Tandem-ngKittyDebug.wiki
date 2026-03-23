@@ -24,25 +24,20 @@ import { EyeCompassDirective } from '../путь/к/директиве';
 
 ---
 
-###  Использование в HTML
-
-В компоненте добавьте атрибут директивы:
-```html
-<div appEyeCompass>
-  ...
-</div>
-```
----
-
+##  Использование в HTML
 ###  Отметьте зрачки
 
-Каждый зрачок должен иметь атрибут `data-pupil`:
+Каждый зрачок должен иметь атрибут `appDataPupil`:
 ```html
-<ellipse data-pupil ... />
-<path data-pupil ... />
+<ellipse appDataPupil ... />
+<path appDataPupil ... />
 ```
-> Работает для `<ellipse>` и `<path>`.
 
+---
+
+##  Вы можете добавить данный атрибут к любому элементу и он будет следить за курсором :)
+
+---
 ## Пожалуйста, не переворачивайте свои SVG!
 В макете в [фигме](https://www.figma.com/design/9dnTfy6UhYytkxXTwezLT0/ngKittyDebug?node-id=0-1&t=UYw5tgQYpQzXKX4B-0) уже есть отзеркаленные котики  
 Но если вам нужен косоглазик- переворачивайте в коде :D 
